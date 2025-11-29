@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "PPNeueCorp";
+    src: url("/fonts/PPNeueCorp-CompactMedium-BF6732c5c5cbf6e.otf") format("opentype");
+    font-weight: 500;
+    font-style: normal;
+}
+
+@theme {
+    --font-sans: "PPNeueCorp", sans-serif;
+    --color-bcg-main: #F5F7FB;
+    --color-bcg-btn: #0082FF;
+    --color-bcg-input: #C6CED6;
+
+    --text-64: 64px;
+
+    --padding-25: 25px;
+    --padding-42: 42px;
+    --padding-73: 73px;
+
+    --shadow-inner-input: inset 4px 4px 4px 0 rgba(0, 0, 0, 0.4);
+}
+
+
+html {
+    @apply font-sans;
+}
